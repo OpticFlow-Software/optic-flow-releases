@@ -3,13 +3,6 @@
 This is the official download page for **OpticFlow**, the desktop app for
 opticians. Installers for macOS and Windows are published here.
 
-👉 **[Download the latest version](../../releases/latest)**
-
-Once installed, **OpticFlow keeps itself up to date automatically** — you only
-need to download by hand for the first install.
-
----
-
 ## Which file do I download?
 
 Open the [latest release](../../releases/latest) and, under **Assets**, pick the
