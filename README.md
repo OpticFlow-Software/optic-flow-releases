@@ -36,35 +36,3 @@ folder.
 | `OpticFlow_<version>_x64_en-US.msi` | Alternative, for managed/business deployments. |
 
 **To install:** run the `-setup.exe` and follow the prompts.
-
----
-
-## First-launch security notice (normal)
-
-The first time you open OpticFlow, your operating system may warn that it's from
-an "unidentified developer." This is expected for this app and **safe to allow**:
-
-- **macOS:** right-click (or Control-click) the app → **Open** → **Open** again.
-- **Windows:** click **More info** → **Run anyway**.
-
-You only have to do this once. Future automatic updates install without any
-prompt.
-
----
-
-## Automatic updates
-
-OpticFlow checks for updates on its own and offers to install them in
-**Impostazioni → Aggiornamenti**. Every update is cryptographically signed and
-verified before it's applied, so you always get a genuine build.
-
-You can ignore the other files on a release (`latest.json`, `.app.tar.gz`,
-`.sig`, and the auto-generated "Source code" archives) — those are used by the
-updater, not downloaded by hand.
-
----
-
-## Need help?
-
-If a download won't install or you're not sure which file to pick, contact your
-OpticFlow support address.
