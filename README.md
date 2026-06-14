@@ -1,31 +1,31 @@
-# OpticFlow — Downloads
+# OpticFlow — Download
 
-This is the official download page for **OpticFlow**, the desktop app for
-opticians. Installers for macOS and Windows are published here.
+Questa è la pagina ufficiale di download di **OpticFlow**, l'applicazione
+desktop per ottici. Qui vengono pubblicati gli installer per macOS e Windows.
 
-## Which file do I download?
+## Quale file devo scaricare?
 
-Open the [latest release](../../releases/latest) and, under **Assets**, pick the
-one file for your computer:
+Apri l'[ultima versione](../../releases/latest) e, nella sezione **Assets**,
+scegli l'unico file adatto al tuo computer:
 
 ### 🍎 macOS
 
-| Your Mac | Download |
-|----------|----------|
-| Apple Silicon (M1, M2, M3, M4…) | `OpticFlow_<version>_aarch64.dmg` |
-| Intel | `OpticFlow_<version>_x64.dmg` |
+| Il tuo Mac | Download |
+|------------|----------|
+| Apple Silicon (M1, M2, M3, M4…) | `OpticFlow_<versione>_aarch64.dmg` |
+| Intel | `OpticFlow_<versione>_x64.dmg` |
 
-*Not sure which?* → Apple menu  → **About This Mac**. If it says "Apple M…",
-choose Apple Silicon; if it says "Intel", choose Intel.
+*Non sai quale scegliere?* → menu Apple  → **Informazioni su questo Mac**. Se
+indica "Apple M…", scegli Apple Silicon; se indica "Intel", scegli Intel.
 
-**To install:** open the `.dmg` and drag **OpticFlow** into your Applications
-folder.
+**Per installare:** apri il file `.dmg` e trascina **OpticFlow** nella cartella
+Applicazioni.
 
 ### 🪟 Windows
 
-| Download | Notes |
-|----------|-------|
-| `OpticFlow_<version>_x64-setup.exe` | **Recommended.** Standard installer — just run it. |
-| `OpticFlow_<version>_x64_en-US.msi` | Alternative, for managed/business deployments. |
+| Download | Note |
+|----------|------|
+| `OpticFlow_<versione>_x64-setup.exe` | **Consigliato.** Installer standard — basta eseguirlo. |
+| `OpticFlow_<versione>_x64_en-US.msi` | Alternativa, per installazioni gestite/aziendali. |
 
-**To install:** run the `-setup.exe` and follow the prompts.
+**Per installare:** esegui il file `-setup.exe` e segui le istruzioni.
